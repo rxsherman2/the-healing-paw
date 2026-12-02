@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .btn { @apply inline-block rounded-full bg-brand-600 px-6 py-3 font-semibold text-white transition hover:bg-brand-700; }
+  .card { @apply rounded-2xl bg-white p-6 shadow-sm ring-1 ring-slate-100 transition hover:shadow-md; }
+  .container-x { @apply mx-auto max-w-6xl px-4; }
+}
